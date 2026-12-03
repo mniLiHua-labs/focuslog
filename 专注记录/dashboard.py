@@ -1189,7 +1189,7 @@ document.getElementById('btnSelPage').onclick = () => {
 document.getElementById('btnSelNone').onclick = () => { ASSIST_SEL.clear(); renderAssist(); };
 document.getElementById('btnBulk').onclick = () => {
   const to = document.getElementById('bulkTo').value;
-  const out = document.getElementById('catOut') || document.getElementById('assistHint');
+  const out = document.getElementById('assistHint');
   if (!to){ if (out) out.textContent = '先在右下「批量调整到…」里选一个分类'; return; }
   if (!ASSIST_SEL.size){ if (out) out.textContent = '先勾选要调整的行（或用「全选本页」）'; return; }
   ASSIST_SEL.forEach((v, i) => { ASSIST_SEL.set(i, {to: to, newName: ''}); });
