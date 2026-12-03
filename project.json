@@ -1,0 +1,33 @@
+{
+  "name": "focuslog",
+  "description": "纯本地 Windows 前台窗口与专注时长记录工具，数据不出本机。",
+  "commands": {
+    "test": "python 工具\\检查面板.py",
+    "test-history": "python tests\\selftest.py",
+    "build": "工具\\build.bat"
+  },
+  "workspace": {
+    "name": "focuslog",
+    "context_policy": {
+      "version": 1,
+      "project_namespace": "个人工具/focuslog",
+      "visibility": "project",
+      "read_scopes": [
+        "global",
+        "workspace",
+        "project"
+      ],
+      "cross_project": "index-only",
+      "allowed_project_refs": [],
+      "restricted_paths": [
+        ".codebuddy/memory/**",
+        "credentials/**",
+        "secrets/**",
+        "当前/**",
+        "私有/**",
+        "资料/**"
+      ]
+    },
+    "description": "纯本地 Windows 前台窗口与专注时长记录工具，数据不出本机。"
+  }
+}
